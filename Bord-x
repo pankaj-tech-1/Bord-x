@@ -1,0 +1,54 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Notice Board</title>  
+<style>  
+  body {  
+    margin:0;  
+    padding:0;  
+    height:100vh;  
+    background: #000; /* Full screen black */  
+    display:flex;  
+    justify-content:center;  
+    align-items:center;  
+    font-family: Arial, sans-serif;  
+  }  #board {
+width: 100%;
+height: 100%;
+background: #000;
+color: #fff;
+overflow-y: auto; /* Vertical scroll /
+overflow-x: hidden;
+font-size: 16px; / Standard web size */
+padding: 20px;
+box-sizing: border-box;
+}
+
+a {
+color: #00f; /* Link color */
+text-decoration: underline;
+}
+
+#board::-webkit-scrollbar {
+width: 10px; /* Vertical scrollbar width */
+}
+#board::-webkit-scrollbar-thumb {
+background-color: rgba(255,255,255,0.3);
+border-radius: 10px;
+}
+</style>
+
+</head>  
+<body>  
+  <div id="board">  
+    Hi  
+    <br><br>  
+    <a href="https://example.com" target="_blank">Click Me!</a>  
+    <br><br>  
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.  
+    <br><br>  
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.  
+  </div>  
+</body>  
+</html>
